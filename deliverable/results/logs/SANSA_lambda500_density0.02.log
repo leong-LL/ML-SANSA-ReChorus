@@ -1,0 +1,66 @@
+Namespace(model_name='SANSA', model_mode='')
+--------------------------------------------- BEGIN: 2026-12-07 12:33:54 ---------------------------------------------
+
+===================================
+ Arguments          | Values       
+===================================
+ batch_size         | 256         
+ data_appendix      |             
+ dataset            | MovieLens_1M
+ density            | 0.02        
+ dropout            | 0           
+ early_stop         | 10          
+ epoch              | 200         
+ eval_batch_size    | 256         
+ gpu                | 0           
+ l2                 | 0           
+ lr                 | 0.001       
+ main_metric        |             
+ num_neg            | 1           
+ num_workers        | 0           
+ optimizer          | Adam        
+ random_seed        | 0           
+ reg_lambda         | 500.0       
+ save_final_results | 1           
+ test_all           | 0           
+ topk               | 10,20       
+===================================
+Device: cpu
+Load corpus from ../data/MovieLens_1M/BaseReader.pkl
+SANSA(cholmod) built: lambda=500.0, density=0.02, B nnz=230101/11675889 (1.971%)
+#params: 0
+SANSA()
+Test Before Training: (HR@10:0.6533,NDCG@10:0.4009,HR@20:0.7954,NDCG@20:0.4370)
+
+Dev  After Training: (HR@10:0.6930,NDCG@10:0.4288,HR@20:0.8204,NDCG@20:0.4612)
+
+Test After Training: (HR@10:0.6533,NDCG@10:0.4009,HR@20:0.7954,NDCG@20:0.4370)
+Saving top-100 recommendation results to: ../log/SANSA/SANSA__MovieLens_1M__0__lr=0/rec-SANSA-dev.csv
+dev Prediction results saved!
+Saving top-100 recommendation results to: ../log/SANSA/SANSA__MovieLens_1M__0__lr=0/rec-SANSA-test.csv
+test Prediction results saved!
+
+--------------------------------------------- END: 2026-12-07 12:34:02 ---------------------------------------------
+
+
+Prepare dev:   0%|          | 0/6040 [00:00<?, ?it/s]
+Prepare dev:  99%|█████████▉| 5986/6040 [00:00<00:00, 49906.09it/s]
+                                                                   
+
+Prepare test:   0%|          | 0/6040 [00:00<?, ?it/s]
+                                                      
+
+Predict:   0%|                                                               | 0/24 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/24 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/24 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/24 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/24 [00:00<?, ?it/s]
+                                                                                                    

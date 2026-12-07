@@ -1,0 +1,23 @@
+dataset,method,config,best_iter,time_s,dev_HR@10,dev_NDCG@10,test_HR@10,test_NDCG@10,test_HR@20,test_NDCG@20
+Grocery_and_Gourmet_Food,EASE,lambda=100,-,46.0,0.4295,0.298,0.3585,0.2346,0.4423,0.2557
+Grocery_and_Gourmet_Food,EASE,lambda=500,-,45.6,0.4632,0.3159,0.389,0.2517,0.481,0.2749
+Grocery_and_Gourmet_Food,EASE,lambda=1000,-,48.7,0.4727,0.3195,0.406,0.2586,0.4978,0.2817
+Grocery_and_Gourmet_Food,SANSA,lambda=500_density=0.001,-,39.6,0.2816,0.2233,0.2203,0.1674,0.221,0.1676
+Grocery_and_Gourmet_Food,SANSA,lambda=500_density=0.005,-,38.7,0.3701,0.2774,0.3058,0.2167,0.3145,0.219
+Grocery_and_Gourmet_Food,SANSA,lambda=500_density=0.02,-,39.0,0.4588,0.3151,0.3868,0.2526,0.4463,0.2677
+Grocery_and_Gourmet_Food,SANSA,lambda=500_density=0.1,-,43.0,0.4583,0.3148,0.3825,0.2495,0.4496,0.2665
+Grocery_and_Gourmet_Food,SANSA,lambda=500_density=1,-,46.1,0.4632,0.3159,0.389,0.2517,0.481,0.2749
+MovieLens_1M,EASE,lambda=100,-,20.9,0.655,0.4144,0.6141,0.3815,0.7391,0.4131
+MovieLens_1M,EASE,lambda=500,-,22.5,0.7116,0.4458,0.676,0.4143,0.8053,0.4471
+MovieLens_1M,EASE,lambda=1000,-,20.9,0.7219,0.4478,0.6876,0.4204,0.8177,0.4535
+MovieLens_1M,SANSA,lambda=500_density=0.001,-,14.9,0.5161,0.3401,0.48,0.3136,0.5169,0.3231
+MovieLens_1M,SANSA,lambda=500_density=0.005,-,12.8,0.6685,0.4149,0.6341,0.3893,0.7619,0.4217
+MovieLens_1M,SANSA,lambda=500_density=0.02,-,14.7,0.693,0.4288,0.6533,0.4009,0.7954,0.437
+MovieLens_1M,SANSA,lambda=500_density=0.1,-,17.5,0.7017,0.4382,0.6722,0.4114,0.8041,0.4448
+MovieLens_1M,SANSA,lambda=500_density=1,-,21.5,0.7116,0.4458,0.676,0.4143,0.8053,0.4471
+Grocery_and_Gourmet_Food,BPRMF,emb64 lr1e-3 l2 1e-6,71,599.3,0.5164,0.3333,0.4525,0.274,0.5611,0.3014
+Grocery_and_Gourmet_Food,NeuMF,emb64 layers[64] lr5e-4,20,222.2,0.4981,0.313,0.438,0.2606,0.5491,0.2886
+MovieLens_1M,BPRMF,emb64 lr1e-3 l2 1e-6,47,887.4,0.6914,0.4174,0.6646,0.3942,0.8263,0.4354
+MovieLens_1M,NeuMF,emb64 layers[64] lr5e-4,40,1432.0,0.6829,0.4094,0.645,0.3819,0.8078,0.4231
+Grocery_and_Gourmet_Food,POP,-,,,,,0.33,0.1689,0.4784,0.2064
+MovieLens_1M,POP,-,,,,,0.4377,0.2423,0.6164,0.2873

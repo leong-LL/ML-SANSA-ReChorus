@@ -1,0 +1,70 @@
+Namespace(model_name='SANSA', model_mode='')
+--------------------------------------------- BEGIN: 2026-12-07 12:18:05 ---------------------------------------------
+
+===========================================
+ Arguments          | Values               
+===========================================
+ batch_size         | 256                 
+ data_appendix      |                     
+ dataset            | Grocery_and_Gourm...
+ density            | 0.001               
+ dropout            | 0                   
+ early_stop         | 10                  
+ epoch              | 200                 
+ eval_batch_size    | 256                 
+ finetune_steps     | 5                   
+ gpu                | 0                   
+ l2                 | 0                   
+ lr                 | 0.001               
+ main_metric        |                     
+ num_neg            | 1                   
+ num_workers        | 0                   
+ optimizer          | Adam                
+ random_seed        | 0                   
+ reg_lambda         | 20.0                
+ save_final_results | 1                   
+ test_all           | 0                   
+ topk               | 10,20               
+ umr_scans          | 1                   
+===========================================
+Device: cpu
+Load corpus from ../data/Grocery_and_Gourmet_Food/BaseReader.pkl
+SANSA built: lambda=20.0, density=0.001, B nnz=67220/75933796 (0.089%)
+#params: 0
+SANSA()
+Test Before Training: (HR@10:0.0519,NDCG@10:0.0495,HR@20:0.0519,NDCG@20:0.0495)
+
+Dev  After Training: (HR@10:0.0811,NDCG@10:0.0776,HR@20:0.0811,NDCG@20:0.0776)
+
+Test After Training: (HR@10:0.0519,NDCG@10:0.0495,HR@20:0.0519,NDCG@20:0.0495)
+Saving top-100 recommendation results to: ../log/SANSA/SANSA__Grocery_and_Gourmet_Food__0__lr=0/rec-SANSA-dev.csv
+dev Prediction results saved!
+Saving top-100 recommendation results to: ../log/SANSA/SANSA__Grocery_and_Gourmet_Food__0__lr=0/rec-SANSA-test.csv
+test Prediction results saved!
+
+--------------------------------------------- END: 2026-12-07 12:19:33 ---------------------------------------------
+
+/home/user/.doubao/agent_mode/workspace/venv/lib/python3.12/site-packages/scipy/sparse/_index.py:216: SparseEfficiencyWarning: Changing the sparsity structure of a csr_matrix is expensive. lil and dok are more efficient.
+  self._set_arrayXarray(i, j, x)
+
+Prepare dev:   0%|          | 0/14681 [00:00<?, ?it/s]
+Prepare dev:  87%|████████▋ | 12721/14681 [00:00<00:00, 127197.99it/s]
+                                                                      
+
+Prepare test:   0%|          | 0/14681 [00:00<?, ?it/s]
+                                                       
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    

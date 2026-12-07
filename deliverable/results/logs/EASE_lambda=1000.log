@@ -1,0 +1,65 @@
+Namespace(model_name='EASE', model_mode='')
+--------------------------------------------- BEGIN: 2026-12-07 12:17:32 ---------------------------------------------
+
+===========================================
+ Arguments          | Values               
+===========================================
+ batch_size         | 256                 
+ data_appendix      |                     
+ dataset            | Grocery_and_Gourm...
+ dropout            | 0                   
+ early_stop         | 10                  
+ epoch              | 200                 
+ eval_batch_size    | 256                 
+ gpu                | 0                   
+ l2                 | 0                   
+ lr                 | 0.001               
+ main_metric        |                     
+ num_neg            | 1                   
+ num_workers        | 0                   
+ optimizer          | Adam                
+ random_seed        | 0                   
+ reg_lambda         | 1000.0              
+ save_final_results | 1                   
+ test_all           | 0                   
+ topk               | 10,20               
+===========================================
+Device: cpu
+Load corpus from ../data/Grocery_and_Gourmet_Food/BaseReader.pkl
+EASE^R built: lambda=1000.0, B nnz=75455282/75933796
+#params: 0
+EASE()
+Test Before Training: (HR@10:0.4060,NDCG@10:0.2586,HR@20:0.4978,NDCG@20:0.2817)
+
+Dev  After Training: (HR@10:0.4727,NDCG@10:0.3195,HR@20:0.5508,NDCG@20:0.3393)
+
+Test After Training: (HR@10:0.4060,NDCG@10:0.2586,HR@20:0.4978,NDCG@20:0.2817)
+Saving top-100 recommendation results to: ../log/EASE/EASE__Grocery_and_Gourmet_Food__0__lr=0/rec-EASE-dev.csv
+dev Prediction results saved!
+Saving top-100 recommendation results to: ../log/EASE/EASE__Grocery_and_Gourmet_Food__0__lr=0/rec-EASE-test.csv
+test Prediction results saved!
+
+--------------------------------------------- END: 2026-12-07 12:17:58 ---------------------------------------------
+
+
+Prepare dev:   0%|          | 0/14681 [00:00<?, ?it/s]
+Prepare dev:  85%|████████▍ | 12472/14681 [00:00<00:00, 124709.12it/s]
+                                                                      
+
+Prepare test:   0%|          | 0/14681 [00:00<?, ?it/s]
+                                                       
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    

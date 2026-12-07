@@ -1,0 +1,40 @@
+Namespace(model_name='POP', model_mode='')
+--------------------------------------------- BEGIN: 2026-12-07 12:40:50 ---------------------------------------------
+
+===================================
+ Arguments          | Values       
+===================================
+ batch_size         | 256         
+ data_appendix      |             
+ dataset            | MovieLens_1M
+ dropout            | 0           
+ early_stop         | 10          
+ epoch              | 200         
+ eval_batch_size    | 256         
+ gpu                | 0           
+ l2                 | 0           
+ lr                 | 0.001       
+ main_metric        |             
+ num_neg            | 1           
+ num_workers        | 0           
+ optimizer          | Adam        
+ random_seed        | 0           
+ save_final_results | 1           
+ test_all           | 0           
+ topk               | 10,20       
+===================================
+Device: cpu
+Load corpus from ../data/MovieLens_1M/BaseReader.pkl
+#params: 0
+POP()
+Prepare dev:   0%|          | 0/6040 [00:00<?, ?it/s]                                                     Prepare test:   0%|          | 0/6040 [00:00<?, ?it/s]Prepare test:  57%|█████▋    | 3428/6040 [00:00<00:00, 34276.27it/s]                                                                    Predict:   0%|                                                               | 0/24 [00:00<?, ?it/s]                                                                                                    Test Before Training: (HR@10:0.4377,NDCG@10:0.2423,HR@20:0.6164,NDCG@20:0.2873)
+Predict:   0%|                                                               | 0/24 [00:00<?, ?it/s]                                                                                                    
+Dev  After Training: (HR@10:0.4359,NDCG@10:0.2390,HR@20:0.6210,NDCG@20:0.2857)
+Predict:   0%|                                                               | 0/24 [00:00<?, ?it/s]                                                                                                    
+Test After Training: (HR@10:0.4377,NDCG@10:0.2423,HR@20:0.6164,NDCG@20:0.2873)
+Saving top-100 recommendation results to: ../log/POP/POP__MovieLens_1M__0__lr=0/rec-POP-dev.csv
+Predict:   0%|                                                               | 0/24 [00:00<?, ?it/s]                                                                                                    dev Prediction results saved!
+Saving top-100 recommendation results to: ../log/POP/POP__MovieLens_1M__0__lr=0/rec-POP-test.csv
+Predict:   0%|                                                               | 0/24 [00:00<?, ?it/s]                                                                                                    test Prediction results saved!
+
+--------------------------------------------- END: 2026-12-07 12:40:54 ---------------------------------------------

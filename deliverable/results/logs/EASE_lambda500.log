@@ -1,0 +1,65 @@
+Namespace(model_name='EASE', model_mode='')
+--------------------------------------------- BEGIN: 2026-12-07 12:32:44 ---------------------------------------------
+
+===================================
+ Arguments          | Values       
+===================================
+ batch_size         | 256         
+ data_appendix      |             
+ dataset            | MovieLens_1M
+ dropout            | 0           
+ early_stop         | 10          
+ epoch              | 200         
+ eval_batch_size    | 256         
+ gpu                | 0           
+ l2                 | 0           
+ lr                 | 0.001       
+ main_metric        |             
+ num_neg            | 1           
+ num_workers        | 0           
+ optimizer          | Adam        
+ random_seed        | 0           
+ reg_lambda         | 500.0       
+ save_final_results | 1           
+ test_all           | 0           
+ topk               | 10,20       
+===================================
+Device: cpu
+Load corpus from ../data/MovieLens_1M/BaseReader.pkl
+EASE^R built: lambda=500.0, B nnz=11665640/11675889
+#params: 0
+EASE()
+Test Before Training: (HR@10:0.6760,NDCG@10:0.4143,HR@20:0.8053,NDCG@20:0.4471)
+
+Dev  After Training: (HR@10:0.7116,NDCG@10:0.4458,HR@20:0.8364,NDCG@20:0.4774)
+
+Test After Training: (HR@10:0.6760,NDCG@10:0.4143,HR@20:0.8053,NDCG@20:0.4471)
+Saving top-100 recommendation results to: ../log/EASE/EASE__MovieLens_1M__0__lr=0/rec-EASE-dev.csv
+dev Prediction results saved!
+Saving top-100 recommendation results to: ../log/EASE/EASE__MovieLens_1M__0__lr=0/rec-EASE-test.csv
+test Prediction results saved!
+
+--------------------------------------------- END: 2026-12-07 12:32:59 ---------------------------------------------
+
+
+Prepare dev:   0%|          | 0/6040 [00:00<?, ?it/s]
+Prepare dev:  99%|█████████▉| 5984/6040 [00:00<00:00, 51644.30it/s]
+                                                                   
+
+Prepare test:   0%|          | 0/6040 [00:00<?, ?it/s]
+                                                      
+
+Predict:   0%|                                                               | 0/24 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/24 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/24 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/24 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/24 [00:00<?, ?it/s]
+                                                                                                    

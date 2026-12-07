@@ -1,0 +1,9 @@
+dataset,dev_HR@10,dev_HR@20,dev_NDCG@10,dev_NDCG@20,exit,model,tag,test_HR@10,test_HR@20,test_NDCG@10,test_NDCG@20,time_s
+Grocery_and_Gourmet_Food,0.4295,0.5049,0.298,0.3169,0,EASE,lambda=100,0.3585,0.4423,0.2346,0.2557,46.0
+Grocery_and_Gourmet_Food,0.4632,0.5408,0.3159,0.3355,0,EASE,lambda=500,0.389,0.481,0.2517,0.2749,45.6
+Grocery_and_Gourmet_Food,0.4727,0.5508,0.3195,0.3393,0,EASE,lambda=1000,0.406,0.4978,0.2586,0.2817,48.7
+Grocery_and_Gourmet_Food,0.2816,0.282,0.2233,0.2234,0,SANSA,lambda=500_density=0.001,0.2203,0.221,0.1674,0.1676,39.6
+Grocery_and_Gourmet_Food,0.3701,0.3769,0.2774,0.2792,0,SANSA,lambda=500_density=0.005,0.3058,0.3145,0.2167,0.219,38.7
+Grocery_and_Gourmet_Food,0.4588,0.5135,0.3151,0.3291,0,SANSA,lambda=500_density=0.02,0.3868,0.4463,0.2526,0.2677,39.0
+Grocery_and_Gourmet_Food,0.4583,0.517,0.3148,0.3296,0,SANSA,lambda=500_density=0.1,0.3825,0.4496,0.2495,0.2665,43.0
+Grocery_and_Gourmet_Food,0.4632,0.5408,0.3159,0.3355,0,SANSA,lambda=500_density=1,0.389,0.481,0.2517,0.2749,46.1
