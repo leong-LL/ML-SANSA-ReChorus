@@ -1,0 +1,91 @@
+Namespace(model_name='POP', model_mode='')
+--------------------------------------------- BEGIN: 2026-12-17 00:08:56 ---------------------------------------------
+
+
+===========================================
+
+ Arguments          | Values               
+
+===========================================
+
+ batch_size         | 256                 
+
+ data_appendix      |                     
+
+ dataset            | Grocery_and_Gourm...
+
+ dropout            | 0                   
+
+ early_stop         | 10                  
+
+ epoch              | 200                 
+
+ eval_batch_size    | 256                 
+
+ gpu                | 0                   
+
+ l2                 | 0                   
+
+ lr                 | 0.001               
+
+ main_metric        |                     
+
+ num_neg            | 1                   
+
+ num_workers        | 0                   
+
+ optimizer          | Adam                
+
+ random_seed        | 0                   
+
+ save_final_results | 1                   
+
+ test_all           | 0                   
+
+ topk               | 10,20               
+
+===========================================
+Device: cpu
+Load corpus from ../data/Grocery_and_Gourmet_Food\BaseReader.pkl
+#params: 0
+POP()
+Test Before Training: (HR@10:0.3300,NDCG@10:0.1689,HR@20:0.4784,NDCG@20:0.2064)
+
+
+Dev  After Training: (HR@10:0.3834,NDCG@10:0.2034,HR@20:0.5348,NDCG@20:0.2418)
+
+
+Test After Training: (HR@10:0.3300,NDCG@10:0.1689,HR@20:0.4784,NDCG@20:0.2064)
+Saving top-100 recommendation results to: ../log/POP\POP__Grocery_and_Gourmet_Food__0__lr=0\rec-POP-dev.csv
+dev Prediction results saved!
+Saving top-100 recommendation results to: ../log/POP\POP__Grocery_and_Gourmet_Food__0__lr=0\rec-POP-test.csv
+test Prediction results saved!
+
+
+--------------------------------------------- END: 2026-12-17 00:09:11 ---------------------------------------------
+[0m
+
+Prepare dev:   0%|          | 0/14681 [00:00<?, ?it/s]
+Prepare dev:  43%|████▎     | 6283/14681 [00:00<00:00, 62469.33it/s]
+Prepare dev:  85%|████████▌ | 12530/14681 [00:00<00:00, 57394.84it/s]
+                                                                     
+
+Prepare test:   0%|          | 0/14681 [00:00<?, ?it/s]
+Prepare test:  31%|███       | 4493/14681 [00:00<00:00, 44718.62it/s]
+Prepare test:  78%|███████▊  | 11456/14681 [00:00<00:00, 59278.89it/s]
+                                                                      
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    

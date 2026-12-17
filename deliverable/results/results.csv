@@ -1,0 +1,7 @@
+dataset,exit,model,tag,test_HR@10,test_HR@20,test_NDCG@10,test_NDCG@20,time_s
+Grocery_and_Gourmet_Food,0,POP,,0.33,0.4784,0.1689,0.2064,22.6
+Grocery_and_Gourmet_Food,0,BPRMF,--emb_size 64 --lr 1e-3 --l2 1e-6 --epoch 200 --early_stop 10,0.4525,0.5611,0.274,0.3014,431.9
+Grocery_and_Gourmet_Food,0,NeuMF,--emb_size 64 --layers [64] --lr 5e-4 --l2 1e-7 --dropout 0.2 --epoch 200 --early_stop 10,0.4375,0.5485,0.2607,0.2887,353.9
+MovieLens_1M,0,POP,,0.4377,0.6164,0.2423,0.2873,10.8
+MovieLens_1M,0,BPRMF,--emb_size 64 --lr 1e-3 --l2 1e-6 --epoch 200 --early_stop 10,0.6646,0.8263,0.3942,0.4354,1685.2
+MovieLens_1M,0,NeuMF,--emb_size 64 --layers [64] --lr 5e-4 --l2 1e-7 --dropout 0.2 --epoch 200 --early_stop 10,0.6442,0.8035,0.3798,0.4202,3358.3
